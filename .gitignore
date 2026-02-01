@@ -1,0 +1,56 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+env/
+ENV/
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Models and large files
+models/*.pt
+models/*.pth
+runs/
+datasets/detection/
+
+# PyTorch
+*.pt
+*.pth
+checkpoint.pth
+
+# Logs and outputs
+*.log
+eval_results.json
+confusion_matrix.png
+precision_recall.png
+detection_output.jpg
+
+# OS
+.DS_Store
+Thumbs.db

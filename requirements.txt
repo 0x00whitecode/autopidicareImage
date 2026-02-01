@@ -1,0 +1,8 @@
+torch
+torchvision
+Pillow
+tqdm
+numpyopencv-python
+ultralytics
+scipy
+scikit-image
